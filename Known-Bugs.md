@@ -13,6 +13,9 @@
 ### Devices/Browsers Impacted
 - Safari on iPadOS
 
+### Reporter
+- benjamin
+
 ### Status
 - Open to anyone wanting to try fixing
 
@@ -25,6 +28,10 @@
 
 ### Devices/Browsers Impacted
 - Safari/Chrome/Windows/iOS/etc.
+
+### Reporter
+- discord username
+- best method of contact
 
 ### Status
 - In progress/open/etc.
