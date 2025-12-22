@@ -23,5 +23,8 @@
 ### Details
 - Describe the bug
 
+### Devices/Browsers Impacted
+- Safari/Chrome/Windows/iOS/etc.
+
 ### Status
 - In progress/open/etc.
