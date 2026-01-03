@@ -4,3 +4,4 @@ example of how to use API service
       ApiConnService.get(`/${routelike}`, { query: query body:{ "key":"value" } }));
 ```
 
+returns parsed JSON object or throws Error
