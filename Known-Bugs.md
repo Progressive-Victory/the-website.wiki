@@ -1,6 +1,5 @@
 # Known Bugs
 
-- iPad Admin Scroll
 - Bug Template
 
 ***
