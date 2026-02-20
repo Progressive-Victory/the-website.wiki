@@ -18,3 +18,4 @@ _Note: How to setup your local environment/quickstart for development is in the 
 - Overview of Intake Flow (discord oauath -> form -> age check -> sms -> join server...what data is saved...how city/state is extracted from ZIP)
 - FAQ
 - Changelog
+- Link to DB Schema (will be wiki pages under API)
