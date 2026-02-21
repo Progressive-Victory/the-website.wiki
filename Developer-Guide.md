@@ -12,6 +12,7 @@
 ## VSCode
 
 Full VSCode Node debugging setup guide: https://code.visualstudio.com/docs/nodejs/nodejs-debugging
+
 General VSCode debugging guide: https://code.visualstudio.com/docs/debugtest/debugging
 
 Minimal Setup Instructions:
