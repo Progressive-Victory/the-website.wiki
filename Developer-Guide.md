@@ -15,8 +15,7 @@ Full VSCode Node debugging setup guide: https://code.visualstudio.com/docs/nodej
 General VSCode debugging guide: https://code.visualstudio.com/docs/debugtest/debugging
 
 Minimal Setup Instructions:
-- Setup `.vscode/launch.json`
-example config:
+- Setup `.vscode/launch.json`, example config:
 ```
 {
 	// Use IntelliSense to learn about possible attributes.
@@ -43,7 +42,7 @@ example config:
   - Detailed instructions: https://code.visualstudio.com/docs/debugtest/debugging
   - Launch options are defined by the `.vscode/launch.json` config, which should only contain 1 entry if using the example.
 - Now the service is running, and any time a breakpoint is reached in code execution, the debug console should pop up so you can inspect.
-  - Trigger breakpoints using the swagger UI (see Testing section) or local website actions.
+  - Trigger breakpoints using the swagger UI (see Testing section in README) or local website actions.
   - Curl is also an option, but less used and supported.
 
 
