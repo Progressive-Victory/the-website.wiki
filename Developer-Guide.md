@@ -9,4 +9,42 @@
 
 # Debugging
 
+## VSCode
+
+Full VSCode Node debugging setup guide: https://code.visualstudio.com/docs/nodejs/nodejs-debugging
+General VSCode debugging guide: https://code.visualstudio.com/docs/debugtest/debugging
+
+Minimal Setup Instructions:
+- Setup `.vscode/launch.json`
+example config:
+```
+{
+	// Use IntelliSense to learn about possible attributes.
+	// Hover to view descriptions of existing attributes.
+	// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "node",
+			"request": "launch",
+			"name": "Launch Program",
+			"skipFiles": ["<node_internals>/**"],
+			"runtimeExecutable": "pnpm",
+			"runtimeArgs": ["dev"]
+		}
+	]
+}
+```
+- Configure `smart` [Auto Attach](https://code.visualstudio.com/docs/nodejs/nodejs-debugging#_auto-attach).
+  - This tells the IDE to debug command/processes launched from the [integrated terminal](https://code.visualstudio.com/docs/terminal/basics).
+- Set [breakpoints](https://code.visualstudio.com/docs/nodejs/nodejs-debugging#_breakpoints).
+  - The IDE will pause code execution when it reaches a breakpoint, allowing you to inspect execution step by step later.
+- Start the-website using the debug tab. (Left side, triangle + bug, Ctrl + Shift + D)
+  - Detailed instructions: https://code.visualstudio.com/docs/debugtest/debugging
+  - Launch options are defined by the `.vscode/launch.json` config, which should only contain 1 entry if using the example.
+- Now the service is running, and any time a breakpoint is reached in code execution, the debug console should pop up so you can inspect.
+  - Trigger breakpoints using the swagger UI (see Testing section) or local website actions.
+  - Curl is also an option, but less used and supported.
+
+
 # Manual Testing
