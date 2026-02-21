@@ -1,7 +1,11 @@
 # PV Website Wiki
 https://www.progressivevictory.win/
 
-_Note: How to setup your local environment/quickstart for development is in the README_
+The PV website primarily serves as a landing page to:
+- Communicate the organization's progressive stance and current activities.
+- Consolidate links to related external resources such as social media channels.
+- Onboard new volunteers into the discord channels.
+- Solicit funding in the form of donations/membership/merchandising.
 
 ## General
 - [External API Docs](https://devapi.progressivevictory.win/docs)
