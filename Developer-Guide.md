@@ -58,7 +58,24 @@ Your local `the-website` connects to your local `the-api` via the configured env
 
 Confirm that the value matches the address printed when `the-api` starts up.
 
+```
+    ~/sc/p/the-api    main  pnpm dev                                 ✔ 
 
+> pv-api@ dev /home/solar464/scratch/progressive_victory/the-api
+> pnpm run build && pnpm run start
+
+
+> pv-api@ build /home/solar464/scratch/progressive_victory/the-api
+> node esbuild.config.js
+
+
+> pv-api@ start /home/solar464/scratch/progressive_victory/the-api
+> node --env-file=.env dist/index.js
+
+{"level":30,"time":1771799363543,"pid":320125,"hostname":"Keter","msg":"Server listening at http://[::1]:8080"}
+{"level":30,"time":1771799363544,"pid":320125,"hostname":"Keter","msg":"Server listening at http://127.0.0.1:8080"}
+Server listening at http://[::1]:8080
+```
 
 
 # Further Reading
