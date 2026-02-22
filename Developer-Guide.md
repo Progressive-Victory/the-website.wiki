@@ -59,7 +59,7 @@ Your local `the-website` connects to your local `the-api` via the configured env
 Confirm that the value matches the address printed when `the-api` starts up.
 
 ```
-    ~/sc/p/the-api    main  pnpm dev                                 ✔ 
+pnpm dev
 
 > pv-api@ dev /home/solar464/scratch/progressive_victory/the-api
 > pnpm run build && pnpm run start
