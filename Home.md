@@ -12,7 +12,7 @@ The PV website primarily serves as a landing page to:
 - [Known Website Bugs](https://github.com/Progressive-Victory/the-website/wiki/Known-Bugs)
 - [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
 
-System Diagram
+## System Diagram
 <img width="1181" height="438" alt="image" src="https://github.com/user-attachments/assets/3c42cc4d-6513-4a26-96e7-b91145850082" />
 
 <details>
