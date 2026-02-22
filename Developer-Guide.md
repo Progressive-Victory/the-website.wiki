@@ -54,7 +54,7 @@ Minimal Setup Instructions:
 ## In repo documentation (under construction)
 https://github.com/Progressive-Victory/the-website/tree/main/docs
 
-## Next JS
+## NextJS
 
 To learn more about Next.js, take a look at the following resources:
 
