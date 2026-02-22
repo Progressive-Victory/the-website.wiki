@@ -56,10 +56,16 @@ Follow `the-api` README and wiki for setup instructions: https://github.com/Prog
 
 Your local `the-website` connects to your local `the-api` via the configured environment variable `PV_WEBSITE_API_URL` in your `.env` file.
 
+```
+# $PROJECT_DIR/.env
+...
+PV_WEBSITE_API_URL="http://localhost:8080"
+```
+
 Confirm that the value matches the address printed when `the-api` starts up.
 
 ```
-pnpm dev
+/home/solar464/scratch/progressive_victory/the-api$ pnpm dev
 
 > pv-api@ dev /home/solar464/scratch/progressive_victory/the-api
 > pnpm run build && pnpm run start
