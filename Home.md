@@ -16,7 +16,8 @@ System Diagram
 <img width="1181" height="438" alt="image" src="https://github.com/user-attachments/assets/3c42cc4d-6513-4a26-96e7-b91145850082" />
 
 <details>
-  <summary>Diagram Source Code</summary>
+<summary>Diagram Source Code</summary>
+
 ```
 @startuml
 cloud "gcloud" {
@@ -53,6 +54,7 @@ cloud "vercel" {
 [User] -[hidden]-> [Neutrino]
 @enduml
 ```
+
 </details>
 
 ## Guides
