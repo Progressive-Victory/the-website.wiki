@@ -59,7 +59,7 @@ Otherwise, for pure `the-website` changes, setting up a local `the-api` is neces
 - testing using browsers other than Google Chrome
 - you refuse to turn off cross-site cookies (which is understandable)
 
-This is because Chrome by default allows cross-site cookies, which is necessary for testing because authentication is done by `the-api` which will have a different domain if your local `the-website` is attempting to contact the canonical dev `the-api`.
+Electro: The authentication flow uses cookies to track your session. Unfortunately, browsers have a pesky habit of blocking cookies from different domains than your own. Privacy and all that. If both the website and API are on localhost, you're good! If they're both on progressivevictory.win, same! If they're on different origins... not so good. Thankfully, Chrome has no such notion of "privacy", so it's more than happy to keep the cookies. Hooray!
 
 ### Connecting to local `the-api`
 
