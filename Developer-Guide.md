@@ -96,6 +96,28 @@ Confirm that the value matches the address printed when `the-api` starts up.
 Server listening at http://[::1]:8080
 ```
 
+## Diversify Testing
+
+This varies based on your project of course, but generally it's worth checking that your feature/UI works on a variety of views.
+
+When starting `the-website`, the output log should also include the network address. You can access your local instance on any device connected to the same wifi network.
+
+At least test:
+- Desktop (presumably the device you're developing on)
+- Mobile (presumably the device you're procrastinating on)
+
+You may also test:
+- different browsers
+- different sizes (resize the browser)
+- log in with different accounts of varying permissions, log out
+- different page magnifications, accessibility layouts
+
+Failing to connect to your locally hosted `the-website` instance may be caused by:
+- not actually sharing a wifi network
+- incorrect address
+- host device firewalls
+- add more as discovered
+
 # Deploy to Preview
 
 While not mandatory, it is possible to deploy branches to preview via Vercel for extra testing by merging to the `dev` branch.
