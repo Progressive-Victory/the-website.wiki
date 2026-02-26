@@ -61,7 +61,7 @@ cloud "vercel" {
 - [How To Interface w/ External API](https://github.com/Progressive-Victory/the-website/wiki/Interfacing-with-the-External-API)
 
 ## To Do
-- [] How To Work On This (ref readme setup, pick issue, make branch, make PR, then we will approve and merge or ask you for changes)
+- [ ] How To Work On This (ref readme setup, pick issue, make branch, make PR, then we will approve and merge or ask you for changes)
 - [] Common Setup Errors
 [] Basic ViTest Guide
 [] Manual Testing Checklist
