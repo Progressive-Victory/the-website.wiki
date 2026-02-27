@@ -1,6 +1,6 @@
 # mySQL Database Structure Overview
 
-Full schemas can be found in the-api repo.
+Full schemas can be found in the-api repo [HERE: /the-api/tree/main/database](https://github.com/Progressive-Victory/the-api/tree/main/database).
 
 ## Tables:
 ### ActBlue Related
