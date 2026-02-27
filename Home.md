@@ -4,8 +4,9 @@ https://www.progressivevictory.win/
 The PV website primarily serves as a landing page to:
 - Communicate the organization's progressive stance and current activities.
 - Consolidate links to related external resources such as social media channels.
-- Onboard new volunteers into the discord channels.
-- Solicit funding in the form of donations/membership/merchandising.
+- Onboard new volunteers into the discord server.
+- Manage funding in the form of donations/membership/merchandising (manage member card shipments, for ex).
+- Manage PV Member permissions and roles
 
 ## General
 - [External API Docs](https://devapi.progressivevictory.win/docs)
