@@ -9,9 +9,6 @@ The PV website primarily serves as a landing page to:
 - Manage PV Member permissions and roles
 
 ## General
-- [External API Docs](https://devapi.progressivevictory.win/docs)
-- [mySQL Database Overview](https://github.com/Progressive-Victory/the-website/wiki/mySQL-Database-Overview)
-- [Known Website Bugs](https://github.com/Progressive-Victory/the-website/wiki/Known-Bugs)
 - [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
 
 ## System Diagram
