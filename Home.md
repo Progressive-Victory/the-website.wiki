@@ -1,10 +1,11 @@
 # PV Website Wiki
-https://www.progressivevictory.win/
+- PROD: https://progressivevictory.win/
+- DEV: https://dev.progressivevictory.win/
 
-The PV website primarily serves as a landing page to:
+### What The Website Does:
 - Communicate the organization's progressive stance and current activities.
 - Consolidate links to related external resources such as social media channels.
-- Onboard new volunteers into the discord server.
+- Onboard new volunteers into the discord server through a custom intake form flow.
 - Manage funding in the form of donations/membership/merchandising (manage member card shipments, for ex).
 - Manage PV Member permissions and roles
 
