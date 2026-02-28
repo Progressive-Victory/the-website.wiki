@@ -13,6 +13,9 @@ The PV website primarily serves as a landing page to:
 - [How To Interface w/ External API](https://github.com/Progressive-Victory/the-website/wiki/Interfacing-with-the-External-API)
 - [Working with API Routes](https://github.com/Progressive-Victory/the-website/wiki/API-Routes-Overview)
 
+## Other
+- [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
+
 ## System Diagram
 <img width="1181" height="438" alt="image" src="https://github.com/user-attachments/assets/3c42cc4d-6513-4a26-96e7-b91145850082" />
 
@@ -57,9 +60,6 @@ cloud "vercel" {
 ```
 </details>
 Last Updated: Feb 2026
-
-## Other
-- [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
 
 ## To Do
 - [X] How To Work On This (ref readme setup, pick issue, make branch, make PR, then we will approve and merge or ask you for changes)
