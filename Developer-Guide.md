@@ -8,6 +8,11 @@
 # Setup FAQ
 
 # Debugging
+## Browser DevTools
+Major browsers contain builtin debugging tools for developers. Use them!
+
+A good resource (though there are probably better ones):
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools
 
 ## VSCode
 
@@ -45,7 +50,6 @@ Minimal Setup Instructions:
 - Now the service is running, and any time a breakpoint is reached in code execution, the debug console should pop up so you can inspect.
   - Trigger breakpoints using the swagger UI (see Testing section in README) or local website actions.
   - Curl is also an option, but less used and supported.
-
 
 # Manual Testing
 
