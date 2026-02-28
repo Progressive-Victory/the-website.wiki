@@ -12,7 +12,7 @@
 ## Where to Start
 - [Developer Guide](https://github.com/Progressive-Victory/the-website/wiki/Developer-Guide)
 - [How To Interface w/ External API](https://github.com/Progressive-Victory/the-website/wiki/Interfacing-with-the-External-API)
-- [Working with API Routes](https://github.com/Progressive-Victory/the-website/wiki/API-Routes-Overview)
+- [Overview of API Routes](https://github.com/Progressive-Victory/the-website/wiki/API-Routes-Overview)
 
 ## Other
 - [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
