@@ -59,7 +59,8 @@ Otherwise, for pure `the-website` changes, setting up a local `the-api` is neces
 - testing using browsers other than Google Chrome
 - you refuse to turn off cross-site cookies (which is understandable)
 
-Electro: The authentication flow uses cookies to track your session. Unfortunately, browsers have a pesky habit of blocking cookies from different domains than your own. Privacy and all that. If both the website and API are on localhost, you're good! If they're both on progressivevictory.win, same! If they're on different origins... not so good. Thankfully, Chrome has no such notion of "privacy", so it's more than happy to keep the cookies. Hooray!
+Electro: 
+> The authentication flow uses cookies to track your session. Unfortunately, browsers have a pesky habit of blocking cookies from different domains than your own. Privacy and all that. If both the website and API are on localhost, you're good! If they're both on progressivevictory.win, same! If they're on different origins... not so good. Thankfully, Chrome has no such notion of "privacy", so it's more than happy to keep the cookies. Hooray!
 
 ### Connecting to local `the-api`
 
@@ -96,7 +97,7 @@ Confirm that the value matches the address printed when `the-api` starts up.
 Server listening at http://[::1]:8080
 ```
 
-## Diversify Testing
+## Permutation Testing
 
 This varies based on your project of course, but generally it's worth checking that your feature/UI works on a variety of views.
 
@@ -105,11 +106,13 @@ When starting `the-website`, the output log should also include the network addr
 At least test:
 - Desktop (presumably the device you're developing on)
 - Mobile (presumably the device you're procrastinating on)
+  - This can be done using your phone, but is easier done on desktop via your browser's devtools
 
 You may also test:
 - different browsers
 - different sizes (resize the browser)
-- log in with different accounts of varying permissions, log out
+- different user profile content
+  - in the future: use predefined different accounts with varying permissions/data
 - different page magnifications, accessibility layouts
 
 Failing to connect to your locally hosted `the-website` instance may be caused by:
