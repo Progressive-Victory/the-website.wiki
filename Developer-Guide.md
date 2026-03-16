@@ -133,16 +133,3 @@ While not mandatory, it is possible to deploy branches to preview via Vercel for
 The preview website url is https://devapi.progressivevictory.win/ and uses a separate dev database.
 
 Do be aware that the `dev` branch my not be up to date with `main`, so don't forget to merge `main` when using it.
-
-# Further Reading
-
-## NextJS
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
