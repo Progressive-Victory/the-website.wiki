@@ -135,9 +135,6 @@ Do be aware that the `dev` branch my not be up to date with `main`, so don't for
 
 # Further Reading
 
-## In repo documentation (under construction)
-https://github.com/Progressive-Victory/the-website/tree/main/docs
-
 ## NextJS
 
 To learn more about Next.js, take a look at the following resources:
