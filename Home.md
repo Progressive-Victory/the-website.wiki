@@ -2,7 +2,7 @@
 
 ### Deploy Links
 - PROD: https://progressivevictory.win/
-- DEV: https://dev.progressivevictory.win/
+- DEV (wip): https://dev.progressivevictory.win/
 
 ### What The Website Does:
 - Communicate the organization's progressive stance and current activities.
