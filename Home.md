@@ -11,12 +11,13 @@
 - Manage funding in the form of donations/membership/merchandising (manage member card shipments, for ex).
 - Manage PV Member permissions and roles
 
-## Where to Start
+## Development Related Pages
 - [Developer Guide](https://github.com/Progressive-Victory/the-website/wiki/Developer-Guide)
+- [Common Knowledge](https://github.com/Progressive-Victory/the-website/wiki/Common-Knowledge)
 - [How To Interface w/ External API](https://github.com/Progressive-Victory/the-website/wiki/Interfacing-with-the-External-API)
 - [Overview of API Routes](https://github.com/Progressive-Victory/the-website/wiki/API-Routes-Overview)
 
-## Other
+## Other Pages
 - [Changelog](https://github.com/Progressive-Victory/the-website/wiki/2026-Website-Changelog)
 - [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
 - [Known Bugs](https://github.com/Progressive-Victory/the-website/wiki/Known-Bugs)
