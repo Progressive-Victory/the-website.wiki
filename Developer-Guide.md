@@ -6,8 +6,6 @@
 5. Make PR from your branch -> dev branch
 6. Contact a tech department lead in discord (#engineering-team or #website-division) for PR review and deployment
 
-# Setup FAQ
-
 # Debugging
 ## Browser DevTools
 Major browsers contain builtin debugging tools for developers. Use them!
@@ -133,3 +131,7 @@ While not mandatory, it is possible to deploy branches to preview via Vercel for
 The preview website url is https://devapi.progressivevictory.win/ and uses a separate dev database.
 
 Do be aware that the `dev` branch my not be up to date with `main`, so don't forget to merge `main` when using it.
+
+# FAQ
+
+Under construction...
