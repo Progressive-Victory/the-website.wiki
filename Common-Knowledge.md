@@ -2,6 +2,7 @@
 - [PV Github Home](https://github.com/Progressive-Victory)
 - [Engineering Team Discord Channel](https://discord.com/channels/928709707542175814/928709707781271559)
 - [2026 Dept Goals](https://docs.google.com/document/d/136D4Mt9ZILpK4teZbdts8DHkv_Te2BHEE6iDXpPdJAs/edit?tab=t.0)
+- [Onboarding](https://docs.google.com/document/d/1hMBXtK9-IZEEJ3MFL7aUYGQm3H6qSguCkRubNOFFywg/edit?tab=t.0#heading=h.3nxtbscgmd2u)
 
 # The Goal
 The PV engineering team primarily focuses on completing programming tasks to support our website, discord bot, and corresponding API. We develop tools to support the national organization, and state teams. We primarily use Typescript, with NextJS, MySQL, and Fastify. Our work ranges from simple to more complex, so anyone with at least a little programming experience, and a will to learn, is welcome to volunteer! Team meetings are Mondays @ 7CT/8ET.
