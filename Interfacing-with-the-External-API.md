@@ -1,3 +1,6 @@
+## General
+[External API Docs](https://devapi.progressivevictory.win/docs)
+
 We have migrated to a system where the website queries an external API that sits between the database and all of our endpoint services to exchange data with the database or discord. The main way this is done is through use of the `onFetch` hook within pages and components. `onFetch` provides a number of methods that correspond to the various HTTP request methods. Using these wrapper methods to interact with `onFetch` is standard practice. Note that the `onFetch` hook handles authorization with the API automatically.
 
 ## onGet
