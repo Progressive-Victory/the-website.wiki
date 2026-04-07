@@ -28,10 +28,11 @@ The following skills are the minimum expectation. People likely will not have th
 - Basic MySQL (if working on `the-api`): https://www.geeksforgeeks.org/dbms/mysql-common-mysql-queries/
 
 ## PV Specific Technology
-React: https://react.dev/learn
-Fastify: https://fastify.dev/docs/latest/Guides/Getting-Started/
-Zod: https://zod.dev/
-Tanstack: https://tanstack.com/query/v5/docs/framework/react/overview
+
+- React: https://react.dev/learn
+- Fastify: https://fastify.dev/docs/latest/Guides/Getting-Started/
+- Zod: https://zod.dev/
+- Tanstack: https://tanstack.com/query/v5/docs/framework/react/overview
 
 
 ### NextJS General Info (not super important)
