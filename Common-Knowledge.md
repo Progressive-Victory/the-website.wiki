@@ -27,7 +27,14 @@ The following skills are the minimum expectation. People likely will not have th
 - IDE usage, Visual Studio Code is the IDE of choice in PV: https://code.visualstudio.com/download
 - Basic MySQL (if working on `the-api`): https://www.geeksforgeeks.org/dbms/mysql-common-mysql-queries/
 
-## NextJS General Info
+## PV Specific Technology
+React: https://react.dev/learn
+Fastify: https://fastify.dev/docs/latest/Guides/Getting-Started/
+Zod: https://zod.dev/
+Tanstack: https://tanstack.com/query/v5/docs/framework/react/overview
+
+
+### NextJS General Info (not super important)
 
 To learn more about Next.js, take a look at the following resources:
 
