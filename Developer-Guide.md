@@ -134,4 +134,9 @@ Do be aware that the `dev` branch my not be up to date with `main`, so don't for
 
 # FAQ
 
-Under construction...
+## Formatting
+We use `prettier`! This is applied via the VSCode extension rather than pre-commit since git hooks haven't been setup and the functionality costs money.
+
+In the future we may add scripts to try to automate this.
+
+## TODO
