@@ -100,6 +100,12 @@ Confirm that the value matches the address printed when `the-api` starts up.
 Server listening at http://[::1]:8080
 ```
 
+### Authentication
+If testing functions requiring special permissions like the admin panel, you can give yourself permissions by:
+- Following previous sections to connect to a local `the-api` instance
+- open Swagger: http://localhost:8080/docs 
+- `PATCH /users/:userId { "roleIds": [1] }`
+
 ## Permutation Testing
 
 This varies based on your project of course, but generally it's worth checking that your feature/UI works on a variety of views.
