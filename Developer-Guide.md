@@ -104,7 +104,9 @@ Server listening at http://[::1]:8080
 If testing functions requiring special permissions like the admin panel, you can give yourself permissions by:
 - Following previous sections to connect to a local `the-api` instance
 - open Swagger: http://localhost:8080/docs 
-- `PATCH /users/:userId { "roleIds": [1] }`
+- open `PATCH /users/{userId}`
+   - set your userID (which can be found with `GET /users/current`)
+   - set body to `{ "roles": [1] }`
 
 ## Permutation Testing
 
