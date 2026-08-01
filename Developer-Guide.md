@@ -52,6 +52,11 @@ Minimal Setup Instructions:
 
 # Manual Testing
 
+## `the-local-setup`
+We have a repository specifically for local development: https://github.com/Progressive-Victory/the-local-setup
+
+The easiest way to test manually is to follow the setup instructions there. All of the repositories are automatically pulled, with a local `mariadb` database for dev data. Otherwise, you can set up the other dependencies by following the below instructions.
+
 ## Connection with `the-api`
 
 ### When to connect to local `the-api`
